@@ -1,0 +1,97 @@
+# That's Not a Deer: game design context
+
+Read this before making concept art, models, UI or code for this game.
+This is the overall overview. Each system will be designed in detail later, so treat anything marked *(draft)* as a suggestion, not a final rule.
+
+## The game in short
+
+- **Platform:** Roblox
+- **Type:** co-op hunting horror, 1 to 6 players
+- **Idea:** players hunt deer in a dark forest, but some deer are secretly skinwalkers controlled by AI. Shoot the wrong one and it hunts you.
+- **Key moment:** a player aims at a deer and has to decide, "Is that really a deer?"
+- **Team:** 3 people, so everything must be simple to build
+
+## Core loop
+
+1. **Lobby:** choose a class, gun and gear, then create a party.
+2. **Camp:** the party teleports to a camp in a procedurally generated forest.
+3. **Hunt:** kill deer and collect their antlers. More beautiful antlers are worth more money.
+4. **Vote at camp:** go deeper for more reward and more risk, or turn back.
+5. **Ending:** get home and keep the money, or everyone dies and keeps only 30%.
+6. **Lobby:** buy better classes, guns and gear, then go again.
+
+## Main rules
+
+- Travel takes in-game time: leave at 7:00, arrive at the next stage at 9:00.
+- Players cannot vote to travel in the middle of the night.
+- Going home takes the same time per stage. From stage 10, leaving at 7:00, the party reaches stage 4 at 19:00 and must survive the night there.
+- That stage loads as the party left it. Killed deer stay gone, and any skinwalker left alive hunts the party.
+- A dead player respawns in the morning. Each death costs every player 10% of the money.
+
+## Mood
+
+- **Day:** calm and quiet, but slightly wrong. Players should feel watched.
+- **Night:** dark and tense. Skinwalkers drop the disguise and hunt.
+- **Deeper stages:** the forest gets darker, thicker and stranger. *(draft)*
+- Fear comes from doubt, sound and shapes in the dark, not from blood or gore.
+
+## Art direction
+
+**The art style is not chosen yet.** We are comparing these four with concept art. Do not assume one unless the prompt names it.
+
+1. **Low-poly:** flat colours, visible facets, no textures
+2. **Smooth cartoon:** rounded shapes, soft shading, clean colours
+3. **Hand-painted:** painted wood grain and edge highlights, storybook feel
+4. **Retro horror:** PS1-era look, low-resolution pixel textures, muted colours
+
+These rules apply to every style:
+
+- Strong, simple silhouettes that read at a distance and in low light
+- Large clean shapes with no tiny parts, so models are easy to build and run well on phones
+- Stylized, never realistic
+- Original designs only: no real brands, and nothing copied from other games
+
+Colour ideas *(draft)*: dark blue-green forest, cold moonlight, and warm amber for safe things such as the campfire and lanterns.
+
+## Things to design
+
+### Deer
+- Natural, calm and believable. Every deer has slightly different antlers.
+- Antler types *(draft)*, from common to rare: Plain, Branched, Silver, Crystal, Ancient. Rarer means bigger, more beautiful and more glowing.
+
+### Skinwalker
+- **Disguised:** looks like a normal deer with something wrong. Clues are very obvious in early stages and subtle in deep ones.
+- **Example clues** *(draft)*: neck bent the wrong way, standing on hind legs, limping walk, staring at players.
+- **Revealed:** still clearly deer-like, but too tall, too thin and moving wrongly. Scary without gore. *(draft)*
+- By day it attacks only when provoked. At night it hunts.
+
+### Rifle
+- A made-up hunting rifle, **not based on any real gun, brand or model**.
+- Believable hunting rifle proportions, slightly simplified and exaggerated. Not toy-like, and not realistic.
+- Each part is a clearly separate shape, because the gun system will move or swap it later:
+  - **Grip:** where the hand holds it, part of the wooden stock
+  - **Magazine:** removable box under the body. Guns loaded straight into the chamber have none.
+  - **Scope:** optional, sits on top and can be removed
+  - **Barrel:** long, with a clear muzzle end for the flash effect
+  - **Bolt:** the part that moves back and forth when firing. On pistols this is the slide.
+- Warm worn wood, dark blue-grey metal and faded red cloth around the grip. *(draft)*
+- Small antler charm and a small glowing amber lantern. *(draft)*
+
+### Camp
+- Campfire, tents and a place to vote. It should feel like the only warm spot in the forest.
+
+### Forest
+- Built from reusable pieces (trees, rocks, bushes, logs) because it is procedurally generated.
+
+## Always avoid
+
+- Realistic or real-world firearms, gun logos, and cutaway or technical gun drawings
+- Blood, gore, or graphic animal death
+- Text, logos or watermarks inside concept art
+- Characters or designs copied from other games, films or shows
+
+## Rules for concept art images
+
+- One subject per image, centred, on a plain light grey background, unless a scene is requested.
+- When comparing styles, keep the design, angle and framing identical and change only the style.
+- Use clear file names, such as `rifle_1_lowpoly.png`.

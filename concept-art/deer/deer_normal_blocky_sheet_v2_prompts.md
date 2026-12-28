@@ -1,0 +1,23 @@
+# Blocky deer concept sheet v2
+
+[Final sheet](deer_normal_blocky_sheet_v2.png) · Built-in imagegen · User-attached deer sheet as reference
+
+## Block construction
+
+Use case: style-transfer. Image 1 is the exact deer identity, proportions, color, pose and page layout reference. Redraw this one landscape 3:2 character model sheet as a dramatically BLOCKIER classic Roblox R6-style game model. Rebuild the geometry in every view as if assembled from a handful of large plain rectangular Roblox Parts and wedges. Change only the construction style. Retain the adult buck's lean tall frame, long legs, level head, calm closed mouth, normal serious expression, coat colors and stance. No humanoids. Replace the existing sculpted triangular anatomy with very few simple planar surfaces. Each part has a single flat color per face, crisp 90 degree edges, square cross sections and clean joins. No bevels whatsoever.
+Torso is ONE long rectangular box, a little deeper at the chest, one uninterrupted flat flank, no muscles, haunch bulges or shoulder patches. Neck is ONE tapered rectangular prism slanting up and forward. Head one modest box, muzzle a smaller long box, charcoal nose a small box, eyes small dark flat squares. Ears thin outward wedges, tail one short wedge. Each leg exactly two long straight-sided blocks, upper block and slimmer lower block, with a single small charcoal cuboid hoof. Straight weight-bearing forelegs with space between them in profile, slight backward bend in hind legs. No knee bumps. Antlers thick straight ivory SQUARE BARS joined at sharp angles, no arcs or rounded sections. Exactly FOUR terminal points per side: one brow tine, two upright tines, and the end of the main beam. Eight tips visible in front and back. The isolated antler matches exactly, four tips total.
+Keep reference warm chestnut, dark brown back and legs, cream throat, belly and underside of tail, straight-edged color boundaries. Clean flat even studio light, uniform pale grey background. No texture, outlines, gradients, smooth shading, fur, extra details, tiny cubes, pixel or voxel style, cuteness, toy proportions, text, labels, grid, scenery, shadows or additional subjects.
+Replicate the two rows of the reference. Upper row large orthographic left-facing side profile, exact front, exact rear. Equal scale, all feet on one invisible horizontal baseline, same shoulder and antler heights. Below, smaller straight overhead plan view facing left, front three-quarter view, and enlarged single detached antler with four points. No perspective except the three-quarter view. Show the exact same blocks and markings from each angle, plenty of margin, nothing touching or cropped.
+
+## Forelegs and upper antlers
+
+Precise edit of this exact blocky buck sheet. Preserve the same R6 block design, flat solid colours, boxy face, six positions, ground line and margins. Correct these two details only.
+1. The upper middle front and upper right rear views currently have three vertical cream bars per antler. Make each have FOUR clearly separated upward square bar tips on EACH side of the head, eight total tips per deer. Arrange four slim upright rectangular tines evenly along each sloping beam to match the four tips of the isolated antler model. Count four on the left, four on the right. Leave the big four-point isolated antler at bottom right untouched.
+2. On the upper left side-profile buck, separate the front legs. Show TWO distinct slim rectangular front legs standing parallel, with a small clear gap of grey between them. Shift one forward and the other slightly back under the chest, so we see four separate dark charcoal box hooves on this side view. All hooves level. Each leg has exactly two stacked slim blocks. 
+Preserve everything else in the image. No text or guides.
+
+## Smaller antler views
+
+Local edit only to antlers in two small views on the bottom row. The entire top row is finished and must stay unchanged. The detached four-prong antler on the lower right is also finished, keep exactly as it is.
+On the SMALL three-quarter deer in the LOWER CENTER there are currently three prongs on each side. Give each of its two antlers four clearly spaced rectangular upright prongs, like the front view directly above. Add the missing tiny fourth square tine in each beam. On the SMALL overhead deer in the LOWER LEFT, change the paired E shapes with three prongs to two matching combs with FOUR evenly spaced short horizontal teeth each. 
+Change nothing else. Preserve the blocky flat-color art style, exact image composition, poses, proportions, hooves, background, and all other areas. No text or other additions.
