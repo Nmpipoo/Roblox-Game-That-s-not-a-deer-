@@ -15,10 +15,21 @@ This is the overall overview. Each system will be designed in detail later, so t
 
 1. **Lobby:** choose a class, gun and gear, then create a party.
 2. **Camp:** the party teleports to a camp in a procedurally generated forest.
-3. **Hunt:** kill deer and collect their antlers. More beautiful antlers are worth more money.
+3. **Hunt:** kill deer, collect their antlers and bring them to the cart at camp. More beautiful antlers are worth more money.
 4. **Vote at camp:** go deeper for more reward and more risk, or turn back.
 5. **Ending:** get home and keep the money, or everyone dies and keeps only 30%.
 6. **Lobby:** buy better classes, guns and gear, then go again.
+
+## Build order
+
+**Current step (29 December 2026):** the lobby and the first playable stage are made at the same time. The lobby place gets its last models and its code. In the Gameplay place the forest, gun, camera and movement work, and deer are next. See `PROJECT_CONTEXT.md` for what exists.
+
+1. **Lobby (now)**
+2. **First playable stage (now)**
+3. **Full run:** party teleport, voting, more stages, return trip, payout
+4. **Release:** saving, shop, gamepasses, polish
+
+Lobby models to make *(draft)*: building or ground with a spawn point, gun shop (outside and inside), a place to pick a class, a place to buy gear, a place to create or join a party, a cart station to choose and upgrade the cart, props and lights.
 
 ## Main rules
 
@@ -27,6 +38,19 @@ This is the overall overview. Each system will be designed in detail later, so t
 - Going home takes the same time per stage. From stage 10, leaving at 7:00, the party reaches stage 4 at 19:00 and must survive the night there.
 - That stage loads as the party left it. Killed deer stay gone, and any skinwalker left alive hunts the party.
 - A dead player respawns in the morning. Each death costs every player 10% of the money.
+
+## Antler storage
+
+A party cannot collect endless antlers. The limit is a shared cart.
+
+- **The cart stays at camp.** Players do not push or pull it through the forest. It travels with the party between stages.
+- Each player carries about 2 antlers on their back and walks slower with full hands, so they return to camp to unload. *(draft)*
+- The party shares one cart with slots, 12 at the start. Plain, Branched and Silver take 1 slot, Crystal 2, Ancient 3. *(draft)*
+- When the cart is full, players throw out a cheap antler to fit a better one. *(draft)*
+- Skinwalkers can knock antlers off the cart, so the party has to guard it. *(draft)*
+- Upgrades, bought with in-game money: hand cart (12 slots), wagon (18), trailer pulled by an ATV (26). *(draft)*
+- **Players choose and upgrade their cart at a cart station in the lobby.**
+- Sell cart skins for Robux, not extra slots, so it does not feel pay to win. *(draft)*
 
 ## Mood
 
@@ -80,8 +104,18 @@ Colour ideas *(draft)*: dark blue-green forest, cold moonlight, and warm amber f
 ### Camp
 - Campfire, tents and a place to vote. It should feel like the only warm spot in the forest.
 
+### Antler cart
+- A wooden two-wheeled hand cart that stands parked at camp. The antlers in it must be easy to see and count from a distance.
+- Each antler has its own notch on the side rails, so a full cart looks full.
+- Separate parts: bed, side rails, two wheels, pull handle, support leg, lantern.
+- The wagon and trailer upgrades use the same wood, metal and lantern, so they look like one family. *(draft)*
+
 ### Forest
+- Biome: a cold northern forest in late autumn. Two forest types: the edge (birch and oak, warm and open) and the deep woods (dense pines, dark). No dead woods.
+- The lobby uses birch trees to feel warm and safe.
 - Built from reusable pieces (trees, rocks, bushes, logs) because it is procedurally generated.
+- The generator gives each tree a different size and rotation, so every piece must look right from all sides and stand on its own.
+- 5 tree types with 5 shapes each (25 trees), so exploring stays interesting. All made: tall pine, crooked pine, oak, birch, and a bare antler-shaped tree (`blender/trees/`).
 
 ## Always avoid
 

@@ -1,0 +1,14 @@
+# Revealed skinwalker v2
+
+[Concept sheet](skinwalker_revealed_v2.png) · [V1 reference](skinwalker_revealed_v1.png) · Built-in imagegen
+
+## Model notes
+
+Preserve the v1 head above the mouth, the angular neck fold and the rear hooves. For a consistent model, use the front view for tooth spacing and the profile for jaw length. Keep the lower teeth attached to the moving jaw. Each front wrist ends in three hooked claws, with the middle claw reaching farthest.
+
+## Prompt
+
+Use case: precise-object-edit. Image 1 is the exact design and layout reference. Create version 2 of this original low-poly Roblox deer monster. Redraw the same three full-body views on one landscape 3:2 model sheet, changing only its mouth and the ends of its two extremely long FRONT legs. Make these changes prominent, sinister and readable at gameplay distance in ALL THREE views.
+1. JAW. Retain the deadpan expression, rectangular charcoal deer nose, ears, antlers, tiny square staring pupils and normal upper half of the face. The muzzle now splits open impossibly far back under the eyes. A distinct slim, angular hinged lower jaw drops down, leaving a clearly open, pitch-black wedge of negative space lined with chunky, sharply triangular ivory teeth. Two longer upper fangs, a few shorter interlocking upper and lower teeth. Neutral predatory open bite, no smile. Keep it elegantly simple and easy to rig. Make the teeth bold enough to read in the frontal view. No blood, tongue, saliva or exposed flesh.
+2. CLAWS. Replace both FRONT hooves only with disturbing elongated, grasping, charcoal-black hooked talons. Each front leg widens slightly at a dark wrist and divides into exactly THREE long separated tapered angular claws that rake FORWARD and then hook down to the ground. Each claw made from just two or three faceted segments with pointed tips, like a distorted split hoof, long and dangerous with clear gaps. Each foreclaw cluster about as long as the deer muzzle. Forelegs still long, thin and load-bearing. Give claws a strong readable splayed silhouette against the pale background. Keep both BACK feet as the original small blunt dark deer hooves, with no claws on hind legs. In the front view the two outer limbs have claws and two inner back legs have hooves.
+Preserve the original tall angular hunched body, crooked folded neck, bone antlers, warm dark chestnut coat and cream stripe, strongly simplified tapered blocky forms and large flat polygon faces. No extra monster features. Same neutral standing model pose in all three views, left-facing side profile, head-on, front three-quarter. Slightly zoom out so the entire nose, every claw, hoof and antler has clear margins and space between views. Even diffuse light, uniform light cool grey background. No texture, outlines, props, characters, prey, violence, gore, lettering, labels, scenery or watermark.

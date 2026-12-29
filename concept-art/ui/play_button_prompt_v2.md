@@ -1,0 +1,5 @@
+# Muted lobby PLAY button
+
+Edited from `play_button_v1.png` with the built-in imagegen tool.
+
+Precise color edit of the attached transparent PLAY game button sprite. Change ONLY the palette to be noticeably quieter, understated and much less colorful, like a weathered national park trail sign. Reduce saturation by about 75 percent. Replace the saturated green face with matte dark charcoal pine green (#273833), with a slightly lighter grey-green top facet. Replace the entire bright orange/gold rim with muted medium weathered taupe brown (#907961) and shadowed walnut. Make the two antler motifs a quiet warm bone beige (#C0B39B). Preserve the high contrast light warm ivory "PLAY" lettering as the brightest part. No bright orange, yellow, vivid green, bright gold, glow or added texture. Preserve exactly the original 3:1 canvas aspect, framing, silhouette, thin border, clipped corners, low-poly bevels, shadow positions, two mirrored angular antlers and large block type spelling exactly PLAY. One isolated centered button, no cropping, retain transparent alpha everywhere outside the button. No scene, no extra graphics, no other text.

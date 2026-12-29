@@ -1,6 +1,10 @@
 # That's Not a Deer: project folder guide
 
-Before any design, art, model or code task, read `game-design/GAME_DESIGN.md`.
+Before any design, art, model or code task, read these in this order:
+
+1. `game-design/PROJECT_CONTEXT.md`: what exists now, where it is, and the rules
+2. `game-design/GAME_DESIGN.md`: what the game is
+3. `game-design/plan.md`: details of what is built
 
 | Folder | What goes in it |
 | --- | --- |

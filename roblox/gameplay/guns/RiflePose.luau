@@ -1,0 +1,1 @@
+-- Not used any more. Replaced by RifleAnimator.luau (2026-12-29). Safe to delete.
